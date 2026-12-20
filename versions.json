@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-20",
+  "runtimes": {
+    "nodeMinSafe": "20.19.0",
+    "pythonMinSafe": "3.12.9"
+  },
+  "products": {
+    "entra-ssl-expiry-radar": {
+      "name": "Entra ID & SSL Expiry Radar",
+      "latestVersion": "1.1.0",
+      "releasedAt": "2026-12-20",
+      "changelog": "Added on-demand Update & Runtime Security Check button (zero background telemetry).",
+      "gumroadUrl": "https://nightpulselabs.gumroad.com/l/entra-ssl-expiry-radar",
+      "itchUrl": "https://nightpulselab.itch.io/entra-ssl-expiry-radar"
+    },
+    "daily-secops-brief": {
+      "name": "Daily SecOps Brief",
+      "latestVersion": "1.1.0",
+      "releasedAt": "2026-12-20",
+      "changelog": "Added on-demand Update & Python Runtime Security Check (--check-updates + briefing footer button) and hardened Docker image.",
+      "gumroadUrl": "https://nightpulselabs.gumroad.com/l/daily-secops-brief",
+      "itchUrl": "https://nightpulselab.itch.io/daily-secops-brief"
+    },
+    "m365-service-health-ticker": {
+      "name": "M365 Service Health Live-Ticker",
+      "latestVersion": "1.1.0",
+      "releasedAt": "2026-12-20",
+      "changelog": "Added on-demand Update & Node.js Runtime Security Check button in the dashboard header.",
+      "gumroadUrl": "https://nightpulselabs.gumroad.com/l/m365-service-health-ticker",
+      "itchUrl": "https://nightpulselab.itch.io/m365-service-health-ticker"
+    },
+    "command-tab": {
+      "name": "Nightpulse Command Tab",
+      "latestVersion": "1.1.0",
+      "releasedAt": "2026-12-20",
+      "changelog": "Added on-demand Update Check button inside Settings.",
+      "gumroadUrl": "https://nightpulselabs.gumroad.com/l/command-tab",
+      "itchUrl": "https://nightpulselab.itch.io/command-tab"
+    }
+  }
+}
