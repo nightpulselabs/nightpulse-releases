@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-27",
   "runtimes": {
     "nodeMinSafe": "20.19.0",
     "pythonMinSafe": "3.12.9"
@@ -32,9 +32,9 @@
     },
     "command-tab": {
       "name": "Nightpulse Command Tab",
-      "latestVersion": "1.1.0",
-      "releasedAt": "2026-12-20",
-      "changelog": "Added on-demand Update Check button inside Settings.",
+      "latestVersion": "1.2.0",
+      "releasedAt": "2026-12-27",
+      "changelog": "Added local Obsidian vault note sync (.md + PNG screenshots + import + auto-sync) and optional Notion database sync.",
       "gumroadUrl": "https://nightpulselabs.gumroad.com/l/command-tab",
       "itchUrl": "https://nightpulselab.itch.io/command-tab"
     }
