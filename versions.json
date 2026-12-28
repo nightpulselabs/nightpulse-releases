@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "runtimes": {
     "nodeMinSafe": "20.19.0",
     "pythonMinSafe": "3.12.9"
@@ -37,6 +37,14 @@
       "changelog": "Added local Obsidian vault note sync (.md + PNG screenshots + import + auto-sync) and optional Notion database sync.",
       "gumroadUrl": "https://nightpulselabs.gumroad.com/l/command-tab",
       "itchUrl": "https://nightpulselab.itch.io/command-tab"
+    },
+    "ad-entra-identity-health-check": {
+      "name": "AD & Entra Identity Health Check",
+      "latestVersion": "1.0.0",
+      "releasedAt": "2026-12-28",
+      "changelog": "Initial flagship release: 60 read-only checks (AD, Entra ID, Exchange Online, Hybrid), native Windows Desktop GUI, interactive EN/DE HTML report, auto-PDF, NIS2/CH-DSG/ISO 27001 mapping, custom logo branding & MSP batch runner.",
+      "gumroadUrl": "https://nightpulselabs.gumroad.com/l/ad-entra-identity-health-check",
+      "itchUrl": "https://nightpulselab.itch.io/ad-entra-identity-health-check"
     }
   }
 }
