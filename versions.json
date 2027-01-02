@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2027-01-02",
   "runtimes": {
     "nodeMinSafe": "20.19.0",
     "pythonMinSafe": "3.12.9"
@@ -45,6 +45,30 @@
       "changelog": "Initial flagship release: 60 read-only checks (AD, Entra ID, Exchange Online, Hybrid), native Windows Desktop GUI, interactive EN/DE HTML report, auto-PDF, NIS2/CH-DSG/ISO 27001 mapping, custom logo branding & MSP batch runner.",
       "gumroadUrl": "https://nightpulselabs.gumroad.com/l/ad-entra-identity-health-check",
       "itchUrl": "https://nightpulselab.itch.io/ad-entra-identity-health-check"
+    },
+    "m365-license-cost-saver-auditor": {
+      "name": "M365 License & Cost-Saver Auditor",
+      "latestVersion": "1.0.1",
+      "releasedAt": "2027-01-01",
+      "changelog": "Flagship release v1.0.1: 100% read-only Microsoft Graph license waste & ROI audit (USD/EUR/CHF), native WPF GUI, interactive EN/DE HTML dashboard, auto-PDF & CSV exports.",
+      "gumroadUrl": "https://nightpulselabs.gumroad.com/l/m365-license-cost-saver-auditor",
+      "itchUrl": "https://nightpulselab.itch.io/m365-license-cost-saver-auditor"
+    },
+    "windows-server-endpoint-baseline-auditor": {
+      "name": "Windows Server & Endpoint Security Baseline & Asset Auditor",
+      "latestVersion": "1.0.2",
+      "releasedAt": "2027-01-01",
+      "changelog": "Flagship release v1.0.2: 16 CIS/NIS2/BSI security baseline checks + integrated Mini-ITAM inventory (local & WinRM fleet), WPF GUI, StrictMode-safe registry reads, auto-PDF & CSV exports.",
+      "gumroadUrl": "https://nightpulselabs.gumroad.com/l/windows-server-endpoint-baseline-auditor",
+      "itchUrl": "https://nightpulselab.itch.io/windows-server-endpoint-baseline-auditor"
+    },
+    "backup-dr-readiness-auditor": {
+      "name": "Backup & DR Readiness Auditor",
+      "latestVersion": "1.0.2",
+      "releasedAt": "2027-01-02",
+      "changelog": "Flagship release v1.0.2: 12 3-2-1-1-0 Backup & DR resilience controls (Veeam/WinBackup/M365), Cyber-Insurance & NIS2 Proof PDF, WPF GUI with demo-profile banner & source indicators.",
+      "gumroadUrl": "https://nightpulselabs.gumroad.com/l/backup-dr-readiness-auditor",
+      "itchUrl": "https://nightpulselab.itch.io/backup-dr-readiness-auditor"
     }
   }
 }
